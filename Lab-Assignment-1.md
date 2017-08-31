@@ -15,3 +15,5 @@ _CLASS DIAGRAM_
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/2.PNG)
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/3.PNG)
+
+There are three iterations. Each iteration has five issues. All the issues are labelled as bug or enhancement or question or invalid, etc. Milestones are estimate
