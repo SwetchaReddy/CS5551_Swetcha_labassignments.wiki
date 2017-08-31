@@ -18,4 +18,6 @@ _CLASS DIAGRAM_
 
 Each issue has assignees, labels, milestones, estimate, etc. Milestones are Iteration 1, Iteration 2, and Iteration 3. Each iteration has five issues. All the issues are labelled as bug or enhancement or question or invalid, etc. 
 
-Each issue is pushed into Backlog, Review,  
+Each issue is pushed into borders namely Icebox, Backlog, Review, InProgress, Done, Closed. 
+
+ 
