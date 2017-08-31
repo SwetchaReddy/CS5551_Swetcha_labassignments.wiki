@@ -12,4 +12,4 @@ CLASS DIAGRAM
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/1.PNG)
 
 
-https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/2.PNG
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/2.PNG)
