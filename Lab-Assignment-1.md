@@ -5,6 +5,8 @@ Doctors treats the patient, he prescribes medicines, tests, and later checks any
 
 CLASS DIAGRAM
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/4.PNG)
+
 
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/1.PNG)
