@@ -18,6 +18,8 @@ _CLASS DIAGRAM_
 
 Each issue has assignees, labels, milestones, estimate, etc. Milestones are Iteration 1, Iteration 2, and Iteration 3. Each iteration has five issues. All the issues are labelled as bug or enhancement or question or invalid, etc. 
 
-Each issue is pushed into borders namely Icebox, Backlog, Review, InProgress, Done, Closed. 
+Each issue is pushed into borders namely Icebox, Backlog, Review, InProgress, Done, Closed.
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%201/Documentation/Capture.PNG) 
 
  
