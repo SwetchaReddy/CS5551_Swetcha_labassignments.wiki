@@ -2,9 +2,10 @@ Here is the wiki page of Lab 2 assignment which comprises creating a web applica
 
 **Wireframes**
 1. Main page
-
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/mainWireframe.PNG)
 
 2. Login page
+
 
 3. Register page
 
