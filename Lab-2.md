@@ -11,9 +11,15 @@ Here is the wiki page of Lab 2 assignment which comprises creating a web applica
 
 3. Register page
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/registerWireframe.PNG)
+
 4. Home page
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/homeWireframe.PNG)
+
 5. Traffic page
+
+![]( https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/trafficWireframe.PNG)
 
 Pages and their redirection or navigation:
 
@@ -23,10 +29,26 @@ Once a person logs in to the application by by clicking on the Login button avai
 
 1. _**Main page**_
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/main.PNG)
+
 2. _**Login page**_
+
+![]( https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/login.PNG)
 
 3. _**Register page**_
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/register.PNG)
+
 4. _**Home page**_
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/home.PNG)
+
 5. _**Traffic page**_
+
+* Florida
+
+![]( https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/trafficFlorida.PNG)
+
+* Kansas city
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/trafficKansas.PNG)
