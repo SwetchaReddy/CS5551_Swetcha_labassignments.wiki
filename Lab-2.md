@@ -1,27 +1,27 @@
 Here is the wiki page of Lab 2 assignment which comprises creating a web application with the pages namely Login, Register, Main, and Home and corresponding Wireframes.
 
 **Wireframes**
-1. Main page
+_**1. Main page**_
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/mainWireframe.PNG)
 
-2. Login page
+_**2. Login page**_
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/loginWireframe.PNG)
 
-3. Register page
+_**3. Register page**_
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/registerWireframe.PNG)
 
-4. Home page
+_**4. Home page**_
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/homeWireframe.PNG)
 
-5. Traffic page
+_**5. Traffic page**_
 
 ![]( https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab2/Documentation/trafficWireframe.PNG)
 
-Pages and their redirection or navigation:
+**PAGES AND THEIR REDIRECTION OR NAVIGATION:**
 
 Once a person opens the main page of the application, he gets login button which directs to a page in which he can login if he is already a user, else can register with the application by clicking on register button available on the login page. A new user can register by giving basic details in the registration form provided on the register page.
 
