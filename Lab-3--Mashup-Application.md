@@ -24,7 +24,24 @@ Once a person opens the login page of the Mashup application, he can login using
 
 Once a person logs in to the application by by clicking on the Login button available on the login page, he is redirected to Mashup page of the application, which has a textbox in which a user can search for the top rated video which is a result of Youtube data API and at the same time can get the word translated into Hindi language which is a result of Google Translate API.
 
- 
+_**1. LOGIN PAGE**_
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%203/Documentation/login3.PNG)
+
+_**2. REGISTER PAGE**_
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%203/Documentation/register3.PNG)
+ 
+_**3. SOCIAL LOGIN THROUGH FACEBOOK PAGE**_
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%203/Documentation/socialLogin.PNG)
+
+_**4. MASHUP APPLICATION PAGE**_
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%203/Documentation/mashupResult.PNG)
+
+* JS Lint
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%203/Documentation/JSLint.PNG)
 
 
