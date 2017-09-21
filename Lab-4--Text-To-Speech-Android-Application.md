@@ -16,4 +16,12 @@ The user can use Google Sign in for this application.
 
 **1. LOGIN PAGE**
 
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/App1.PNG)
+
+2. INVALID CREDENTIALS
+
+If no credentials are entered, the text 'Please enter valid username and password' is displayed.
+
+ 
+
 
