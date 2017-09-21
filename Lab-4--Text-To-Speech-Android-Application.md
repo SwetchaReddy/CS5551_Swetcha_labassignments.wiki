@@ -1,0 +1,11 @@
+This is the wiki page for the Lab 4 Assignment which is the Android Application. 
+Application : Text to Speech
+
+This has four pages:
+1. Login
+2. Register
+3. Google Sign in- OAuth Login
+4. Text to Speech Application page
+
+Once the user gives valid credentials he/she is redirected to the Application page. The user can give any word and listen to how it is pronounced using this Text to Speech Application.
+If the user is new to the application, he can register and 
