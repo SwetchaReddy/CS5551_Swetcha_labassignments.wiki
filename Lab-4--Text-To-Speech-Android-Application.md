@@ -18,39 +18,39 @@ The user can use Google Sign in for this application.
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/App1.PNG)
 
-2. INVALID CREDENTIALS
+**2. INVALID CREDENTIALS**
 
 If no credentials are entered, the text 'Please enter valid username and password' is displayed.
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/PlsEnter.PNG)
 
-3. VALID CREDENTIALS
+**3. VALID CREDENTIALS**
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/Login1.PNG)
 
-4. REGISTER PAGE
+**4. REGISTER PAGE**
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/Signup1.PNG)
 
-5. CREDENTIALS TO REGISTER TO APPLICATION
+**5. CREDENTIALS TO REGISTER TO APPLICATION**
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/Signup.PNG)
 
-6. OAUTH LOGIN
+**6. OAUTH LOGIN**
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/GSign.PNG)
 
-7. OAUTH AGREEMENT
+**7. OAUTH AGREEMENT**
 
 Google asks the user to agree to the terms and conditions, once the user agrees he/she is redirected to Application page.
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/GSign2.PNG)
 
-8. APPLICATION
+**8. APPLICATION**
 
 ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%204/Documentation/App.PNG)
 
-9. APPLICATION RESULT
+**9. APPLICATION RESULT**
 
 The user has given 'friend' as text and the sound is heard and the result is displayed!
 
