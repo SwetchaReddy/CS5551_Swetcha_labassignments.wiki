@@ -1,6 +1,7 @@
 This is the wiki page for the Android application which uses Clarifai API and Walmart Store Locator API.
 
 **Clarifai API** retrieves image from the device and gives details about that item.
+
 **Walmart Store Location API** retrieves the item parameter and gives the nearest walmart stores.
 
 _**Application**_
