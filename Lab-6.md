@@ -1,6 +1,6 @@
 **IONIC FRAMEWORK APPLICATION**
 
-This is an ionic application in which mashup of two services is done. This works as a web and also mobile application.
+This is an ionic application in which mashup of two services is done. This works as a web and also mobile application. Implemented karma to write unit test cases.
 Services used are:
 
 _**1. Google Knowledge Service**_
