@@ -5,9 +5,9 @@ This assignment is an extension to Lab 6 assignment. I have added an extra featu
 Cordova plugin used : **Splash screen**
 Splashscreen opens on the launch of application and then it redirects to the homepage. This is the additional feature added in this assignment. Rest of the application working is the same as the previous one.
 
-**Splash screen**
+> ## `Splash screen`
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/ssplash.png)
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/ssplash.png)
 
 **Homepage of Mashup application**
 
