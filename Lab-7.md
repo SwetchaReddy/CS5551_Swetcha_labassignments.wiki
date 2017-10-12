@@ -6,37 +6,29 @@ Cordova plugin used : **Splash screen**
 Splashscreen opens on the launch of application and then it redirects to the homepage. This is the additional feature added in this assignment. Rest of the application working is the same as the previous one.
 
 > ## `Splash screen`
-
 > ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/ssplash.png)
 
-**Homepage of Mashup application**
+> ## `Homepage of Mashup application`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/home.PNG)
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/home.PNG)
+> ## `Google Knowledge Service`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/Knowledge.PNG)
 
-**Google Knowledge Service**
+> ## `Output of Google Knowledge Service`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/KnowledgeOutput.PNG)
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/Knowledge.PNG)
+> ## `Output of Speech to Text`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/SpeechText.png)
 
-**Output of Google Knowledge Service**
+# IMPLEMENTATION OF YSLOW
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/KnowledgeOutput.PNG)
+> ## `HOME PAGE`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGMashup.PNG)
 
-**Output of Speech to Text**
+> ## `GOOGLE KNOWLEDGE SERVICE`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGGoogle.PNG)
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/SpeechText.png)
-
-**IMPLEMENTATION OF YSLOW**
-
-**HOME PAGE**
-
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGMashup.PNG)
-
-**GOOGLE KNOWLEDGE SERVICE**
-
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGGoogle.PNG)
-
-**SPEECH TO TEXT**
-
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGSpeech.PNG)
+> ## `SPEECH TO TEXT`
+> ![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%207/Documentation/YSGSpeech.PNG)
 
  
