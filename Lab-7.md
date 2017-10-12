@@ -1,4 +1,4 @@
-_Extension to Lab 6 Assignment_
+# `Extension to Lab 6 Assignment`
 
 This assignment is an extension to Lab 6 assignment. I have added an extra feature, the Splash screen cordova plugin to my Mashup application and deployed it to android device. Analysed the performance of all the HTML pages of my application using YSlow.
 
