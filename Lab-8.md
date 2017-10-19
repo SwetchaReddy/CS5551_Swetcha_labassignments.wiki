@@ -13,5 +13,27 @@ Using Node.js Express Framework, the below tasks are achieved.
 
 ### SCREENSHOTS
 
-`HOME PAGE`
+> ## HOME PAGE
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/home.PNG)
+
+> ## SEARCH PAGE
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/search.PNG)
+
+> ## RESULT 1
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/tennis.PNG)
+
+> ## RESULT 2
+
+![]( https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/library.PNG)
+
+> ## FOURSQUARE API RESULT
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/places.PNG)
+
+> ## OPENWEATHERMAP API RESULT
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%208/Documentation/weather.PNG)
 
