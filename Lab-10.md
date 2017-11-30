@@ -2,13 +2,27 @@
 
 ### Deployed an Android application on Smart watch emulator
 
-## Google Custom Search API
+## Google Image Search API
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/a1.png)
+Once we search for the image of our choice we can get the images which are retrieved from the JSON.
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/a2.png)
+# `OUTPUT 1`
 
-![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/a3.png)
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/1.png)
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/2.png)
+'
+# `OUTPUT 2`
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/3.png)
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/4.png)
+
+# `OUTPUT 3`
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/5.png)
+
+![](https://github.com/SwetchaReddy/CS5551_Swetcha_labassignments/blob/master/Lab%2010/Documentation/6.png)
 
 ## NodeJS mashup application deployment on Heroku
 
